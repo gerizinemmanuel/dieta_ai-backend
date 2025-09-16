@@ -1,4 +1,19 @@
 {
   "name": "backend",
-  "packageManager": "yarn@4.9.2"
+  "packageManager": "yarn@4.9.2",
+  "scripts": {
+    "dev": "tsx watch src/server.ts"
+  },
+  "dependencies": {
+    "@fastify/cors": "^11.1.0",
+    "@google/genai": "^1.19.0",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "fastify": "^5.6.0",
+    "tsx": "^4.20.5"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "typescript": "^5.9.2"
+  }
 }
